@@ -21,7 +21,7 @@ AI-powered web app that helps students interact with PDF notes using Google Gemi
 
 ## Quick Start
 ```bash
-git clone https://github.com/Deep7991/smart-study-assistant.git
+git clone https://github.com/Deep7991/AI-Powered-Smart-Study-Assistant.git
 cd smart-study-assistant
 pip install -r requirements.txt
 echo "GEMINI_API_KEY=your_api_key" > .env
